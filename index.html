@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title data-i18n="pageTitle">SHARKLOOM — tanlangan kiyimlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="season-particles" id="seasonParticles" aria-hidden="true"></div>
+  <header class="header">
+    <div class="container nav">
+      <a class="logo brand" href="#top" id="brandHome" aria-label="SHARKLOOM bosh sahifa">
+        <span class="logo-wrapper" aria-hidden="true">
+          <svg class="brand-emblem" viewBox="0 0 40 40" focusable="false">
+            <circle cx="20" cy="20" r="17.5" fill="none" stroke="currentColor" stroke-width="1.6"></circle>
+            <path d="M8.2 27.1 18.4 9.2c1.5 6.8 5.5 11.1 13.4 12.7-4.1 1.5-8.2 1.7-12 .6-4.1-1.1-8 .4-11.6 4.6Z" fill="currentColor"></path>
+            <path d="M12.5 24.2c4.1-1.7 8.3-1.8 12.4-.5" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2"></path>
+          </svg>
+          <svg class="santa-hat" viewBox="0 0 32 30" focusable="false">
+            <path d="M4.8 22.2C9 12.4 16.8 6.2 25.5 3.8c-1 5.8-.2 10.5 2.2 14.3-6.4-1.4-14.1-.1-22.9 4.1Z" fill="#dc2626" stroke="#fff" stroke-linejoin="round" stroke-width="1.4"></path>
+            <path d="M4.8 22.2c6.6-3.5 15.4-4.7 22.9-2.9" fill="none" stroke="#cbd5e1" stroke-linecap="round" stroke-width="4"></path>
+            <circle cx="27.2" cy="19.4" r="3" fill="#fff" stroke="#cbd5e1" stroke-width="1.2"></circle>
+          </svg>
+        </span>
+        <span class="logo-wordmark">SHARKLOOM<span class="logo-period">.</span></span>
+      </a>
+      <div class="nav-right">
+        <span class="nav-note" data-i18n="navNote">Siz uchun tanlangan uslub</span>
+        <div class="header-controls">
+          <label class="language-switcher" aria-label="Tilni tanlang">
+            <svg class="uz-flag" viewBox="0 0 16 11" width="16" height="11" aria-hidden="true" focusable="false">
+              <rect width="16" height="3.67" fill="#0099b5"/><rect y="3.67" width="16" height="3.66" fill="#fff"/><rect y="7.33" width="16" height="3.67" fill="#1eb53a"/>
+              <path d="M0 3.42h16M0 7.58h16" stroke="#ce1126" stroke-width=".34"/>
+              <circle cx="2.55" cy="1.85" r="1.14" fill="#fff"/><circle cx="2.9" cy="1.55" r=".96" fill="#0099b5"/>
+              <g fill="#fff"><circle cx="5" cy="1.05" r=".17"/><circle cx="5.65" cy="1.05" r=".17"/><circle cx="6.3" cy="1.05" r=".17"/><circle cx="5.32" cy="1.7" r=".17"/><circle cx="5.97" cy="1.7" r=".17"/><circle cx="6.62" cy="1.7" r=".17"/></g>
+            </svg>
+            <span>UZ</span>
+            <select id="languageSelect" aria-label="Tilni tanlang">
+              <option value="uz">O'z</option><option value="ru">Рус</option><option value="en">Eng</option><option value="tr">Tr</option>
+            </select>
+          </label>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="Tungi rejimni yoqish">🌙</button>
+          <button class="admin-link" id="adminOpen" type="button">Admin</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <span class="eyebrow">SHARKLOOM · 2026</span>
+        <span class="season-badge" id="seasonBadge" aria-live="polite"></span>
+        <h1 id="heroTitle" data-i18n="heroTitle">O‘z uslubingizni yarating.</h1>
+        <p data-i18n="heroDescription">Har kun uchun nafis va qulay tanlovlar. Yoqqan kiyimingizga buyurtma bering — o‘zimiz qo‘ng‘iroq qilib, barchasini kelishib olamiz.</p>
+        <span class="hero-tag" data-i18n="heroTag">● Tezkor buyurtma · Telefon orqali kelishuv</span>
+      </div>
+      <aside class="hero-showcase" aria-label="SHARKLOOM fashion collection" data-i18n-aria-label="showcaseLabel">
+        <div class="hero-glass-card">
+          <div class="showcase-meta">
+            <span>SHARKLOOM <span class="showcase-est">· EST. 2026</span></span>
+            <span class="showcase-number" id="showcaseNumber" aria-live="polite">01 / 04</span>
+          </div>
+          <svg class="showcase-watermark" viewBox="0 0 240 240" aria-hidden="true" focusable="false">
+            <circle cx="120" cy="120" r="103" fill="none" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="120" cy="120" r="87" fill="none" stroke="currentColor" stroke-width=".7"/>
+            <path d="M56 157 111 59c8 34 31 56 73 64-22 8-44 9-64 3-22-6-43 2-64 31Z" fill="currentColor"/>
+            <path d="M79 142c22-9 44-10 66-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4"/>
+          </svg>
+          <div class="showcase-copy" id="showcaseCopy" aria-live="polite" aria-atomic="true">
+            <span class="showcase-kicker" id="showcaseKicker">TANLANGAN KOLLEKSIYA</span>
+            <h2 id="showcaseTitle">Kundalik uslub. Yangi qiyofa.</h2>
+            <p id="showcaseDescription">Sodda siluetlar, puxta tanlangan matolar va har kun uchun qulaylik.</p>
+          </div>
+          <div class="showcase-footer">
+            <span data-i18n="showcaseFooter">STUDIO COLLECTION · UZBEKISTAN</span>
+            <span class="showcase-footer-mark" aria-hidden="true">SL / 26</span>
+          </div>
+          <div class="showcase-progress" id="showcaseProgress" role="group" aria-label="Slaydlarni tanlang" data-i18n-aria-label="showcaseSlidesLabel">
+            <button type="button" class="showcase-progress-button active" data-slide="0" aria-label="1-slaydga o‘tish" aria-pressed="true"><span class="showcase-progress-track"><span class="showcase-progress-fill"></span></span></button>
+            <button type="button" class="showcase-progress-button" data-slide="1" aria-label="2-slaydga o‘tish" aria-pressed="false"><span class="showcase-progress-track"><span class="showcase-progress-fill"></span></span></button>
+            <button type="button" class="showcase-progress-button" data-slide="2" aria-label="3-slaydga o‘tish" aria-pressed="false"><span class="showcase-progress-track"><span class="showcase-progress-fill"></span></span></button>
+            <button type="button" class="showcase-progress-button" data-slide="3" aria-label="4-slaydga o‘tish" aria-pressed="false"><span class="showcase-progress-track"><span class="showcase-progress-fill"></span></span></button>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="service-strip" aria-label="SHARKLOOM xizmatlari" data-i18n-aria-label="serviceStripLabel">
+      <div class="service-pill"><span class="service-icon" aria-hidden="true">✨</span><span data-i18n="serviceQuality">Saralangan sifatli matolar</span></div>
+      <div class="service-pill"><span class="service-icon" aria-hidden="true">📞</span><span data-i18n="serviceConfirmation">Qo‘ng‘iroq orqali tezkor tasdiqlash</span></div>
+      <div class="service-pill"><span class="service-icon" aria-hidden="true">🚚</span><span data-i18n="serviceDelivery">O‘zbekiston bo‘ylab pochta xizmati</span></div>
+    </section>
+
+    <section class="catalog" aria-labelledby="catalogTitle">
+      <div class="catalog-title">
+        <div><span class="eyebrow" data-i18n="catalogEyebrow">Bizning tanlov</span><h2 id="catalogTitle" data-i18n="catalogTitle">Kolleksiya</h2></div>
+        <span class="result-count" id="resultCount"></span>
+      </div>
+      <div class="tools">
+        <label class="search"><input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" data-i18n-aria-label="searchLabel" placeholder="Kiyim nomini yozing..." aria-label="Kiyim nomini qidirish"></label>
+        <nav class="filters" id="filters" aria-label="Mahsulot kategoriyalari" data-i18n-aria-label="categoryLabel">
+          <button class="filter active" type="button" data-category="Barchasi" data-i18n="categoryAll">Barchasi</button>
+          <button class="filter" type="button" data-category="Erkaklar" data-i18n="categoryMen">Erkaklar</button>
+          <button class="filter" type="button" data-category="Ayollar" data-i18n="categoryWomen">Ayollar</button>
+          <button class="filter" type="button" data-category="Poyabzal" data-i18n="categoryShoes">Poyabzal</button>
+          <button class="filter" type="button" data-category="Aksessuarlar" data-i18n="categoryAccessories">Aksessuarlar</button>
+        </nav>
+      </div>
+      <div class="grid" id="products" aria-live="polite" aria-busy="true">
+        <div class="skeleton-card" aria-hidden="true"><div class="skeleton skeleton-image"></div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-meta"></div><div class="skeleton skeleton-action"></div></div>
+        <div class="skeleton-card" aria-hidden="true"><div class="skeleton skeleton-image"></div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-meta"></div><div class="skeleton skeleton-action"></div></div>
+        <div class="skeleton-card" aria-hidden="true"><div class="skeleton skeleton-image"></div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-meta"></div><div class="skeleton skeleton-action"></div></div>
+        <div class="skeleton-card" aria-hidden="true"><div class="skeleton skeleton-image"></div><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-meta"></div><div class="skeleton skeleton-action"></div></div>
+      </div>
+      <div class="load-more-wrap" hidden>
+        <button class="load-more-button" id="loadMoreProducts" type="button" aria-controls="products" hidden></button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> <span data-i18n="footerNote">SHARKLOOM. To‘lov va yetkazib berish telefon orqali kelishiladi; uzoq hududlarga pochta xizmati mavjud.</span></span>
+      <nav class="social-links" aria-label="SHARKLOOM aloqa va ijtimoiy tarmoqlari" data-i18n-aria-label="socialLabel">
+        <a href="https://instagram.com/shark.loom.uz" target="_blank" rel="noopener noreferrer">Instagram <span>@shark.loom.uz</span></a>
+        <a href="https://t.me/sharkloom_uz" target="_blank" rel="noopener noreferrer">Telegram <span>@sharkloom_uz</span></a>
+        <a href="tel:+998931150389" aria-label="SHARKLOOM telefon raqami: +998 93 115-03-89" data-i18n-aria-label="ownerPhoneLabel">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/></svg>
+          <span>+998 93 115-03-89</span>
+        </a>
+      </nav>
+    </div>
+  </footer>
+  <button class="floating-cart" id="cartOpen" type="button" aria-label="Savatni ochish" data-i18n-aria-label="cartOpen">
+    <span data-i18n="cart">Savat</span><span class="cart-count" id="cartCount">0</span>
+  </button>
+
+  <div class="overlay" id="orderOverlay">
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+      <button class="close" type="button" data-close="orderOverlay" aria-label="Yopish" data-i18n-aria-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <span class="eyebrow" data-i18n="order">Buyurtma</span>
+      <h2 id="orderTitle" data-i18n="checkoutTitle">Buyurtmani rasmiylashtirish</h2>
+      <div id="checkoutItems"></div>
+      <div class="cart-total"><span>Jami</span><span id="checkoutTotal">0 so‘m</span></div>
+      <form id="orderForm">
+        <div class="field"><label for="customerName" data-i18n="fullName">Ism Familiya</label><input id="customerName" name="name" autocomplete="name" required maxlength="100" placeholder="Ism va familiyangiz" data-i18n-placeholder="namePlaceholder"></div>
+        <div class="field"><label for="customerPhone" data-i18n="phone">Telefon raqam</label><input id="customerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="17" placeholder="+998 90 123-45-67"></div>
+        <div class="info-badge" data-i18n="checkoutInfo">Buyurtma qoldiring — tez orada qo‘ng‘iroq qilib, to‘lov va yetkazib berish (uzoq hududlarga pochta orqali) shartlarini kelishib olamiz.</div>
+        <button class="primary" type="submit" data-i18n="sendOrder">Buyurtmani yuborish</button>
+        <p class="notice" id="orderNotice" role="status"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="overlay cart-overlay" id="cartOverlay">
+    <section class="dialog cart-dialog" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <button class="close" type="button" data-close="cartOverlay" aria-label="Yopish" data-i18n-aria-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <span class="eyebrow" data-i18n="yourSelection">Tanlovingiz</span>
+      <h2 id="cartTitle" data-i18n="cart">Savat</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total"><span>Jami</span><span id="cartTotal">0 so‘m</span></div>
+      <button class="primary" id="checkoutCart" type="button" data-i18n="checkoutTitle">Buyurtmani rasmiylashtirish</button>
+      <p class="notice" id="cartNotice" role="status"></p>
+    </section>
+  </div>
+
+  <div class="overlay" id="confirmationOverlay">
+    <section class="dialog confirmation" role="dialog" aria-modal="true" aria-labelledby="confirmationTitle">
+      <div class="confirmation-mark" aria-hidden="true">✓</div>
+      <h2 id="confirmationTitle" data-i18n="orderReceived">Buyurtmangiz qabul qilindi!</h2>
+      <p data-i18n="callSoon">Tez orada sizga qo‘ng‘iroq qilamiz.</p>
+      <button class="primary" type="button" data-close="confirmationOverlay" data-i18n="continueShopping">Xaridni davom ettirish</button>
+    </section>
+  </div>
+
+  <div class="overlay" id="productDetailOverlay">
+    <section class="dialog product-detail-dialog" role="dialog" aria-modal="true" aria-labelledby="productDetailTitle">
+      <button class="close" type="button" data-close="productDetailOverlay" aria-label="Yopish" data-i18n-aria-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <div class="product-detail-layout">
+        <div class="detail-gallery product-detail-gallery">
+          <div class="product-detail-thumbnails" id="productDetailThumbnails" aria-label="Mahsulot rasmlari"></div>
+          <div class="product-detail-image-wrap">
+          <img id="productDetailImage" alt="">
+          <span class="product-stock-badge" data-i18n="stock">Sotuvda bor</span>
+          <button class="product-share-button" id="productDetailShare" type="button" data-i18n="share">↗ Ulashish</button>
+          </div>
+        </div>
+        <div class="product-detail-copy">
+          <span class="eyebrow" id="productDetailCategory"></span>
+          <h2 id="productDetailTitle"></h2>
+          <p class="product-detail-price" id="productDetailPrice"></p>
+          <div class="product-delivery-info">
+            <div class="product-delivery-banner">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7zM7 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm11 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M14 13h7"/></svg>
+              <span data-i18n="deliveryInfo">Yetkazib berish: <b>30 000 so‘mdan</b> (viloyatga qarab pochta orqali)</span>
+            </div>
+            <div class="product-info-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg>
+              <span data-i18n="paymentInfo">To‘lov: Oldindan kelishilgan holda</span>
+            </div>
+            <div class="product-info-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M10 18h4"/></svg>
+              <span data-i18n="operatorInfo">Operator siz bilan bog‘lanib tasdiqlaydi</span>
+            </div>
+            <div class="product-info-row product-contact-row">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.84.58 2.8.7A2 2 0 0 1 22 16.92Z"/></svg>
+              <a href="tel:+998931150389" data-i18n="contactForQuestions">Savollar uchun: +998 93 115-03-89</a>
+            </div>
+          </div>
+          <div class="product-detail-description-wrap">
+            <h3 data-i18n="aboutProduct">Mahsulot haqida</h3>
+            <p class="product-detail-description" id="productDetailDescription"></p>
+          </div>
+          <div class="product-detail-sizes-wrap">
+            <span class="product-detail-sizes-title" data-i18n="chooseSize">Razmerni tanlang</span>
+            <div class="product-detail-sizes" id="productDetailSizes" role="group" aria-label="Mahsulot razmeri" data-i18n-aria-label="productSize"></div>
+          </div>
+          <form class="product-detail-order-form" id="productDetailOrderForm">
+            <div class="field"><label for="detailCustomerName" data-i18n="fullName">Ism Familiya</label><input id="detailCustomerName" name="name" autocomplete="name" required maxlength="100" placeholder="Ism va familiyangiz" data-i18n-placeholder="namePlaceholder"></div>
+            <div class="field"><label for="detailCustomerPhone" data-i18n="phone">Telefon raqam</label><input id="detailCustomerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="17" placeholder="+998 90 123-45-67"></div>
+            <button class="primary" type="submit" data-i18n="placeOrder">Buyurtma berish</button>
+            <p class="notice" id="detailOrderNotice" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="overlay" id="deleteConfirmOverlay">
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="deleteConfirmTitle">
+      <button class="close" type="button" data-close="deleteConfirmOverlay" aria-label="Yopish" data-i18n-aria-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <h2 id="deleteConfirmTitle">Mahsulot o‘chirilsinmi?</h2>
+      <p class="dialog-subtitle">Bu amalni bekor qilib bo‘lmaydi.</p>
+      <div class="confirm-actions">
+        <button class="secondary" id="cancelDelete" type="button">Bekor qilish</button>
+        <button class="danger-button" id="confirmDelete" type="button">O‘chirish</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="overlay" id="adminOverlay">
+    <section class="dialog admin-dialog" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+      <button class="close" type="button" data-close="adminOverlay" aria-label="Yopish" data-i18n-aria-label="close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      <span class="eyebrow">Faqat do‘kon egasi uchun</span>
+      <h2 id="adminTitle">Do‘kon boshqaruvi</h2>
+      <p class="dialog-subtitle">Qo‘shilgan mahsulotlar bulutli bazada saqlanadi va barcha tashrif buyuruvchilarga ko‘rinadi.</p>
+      <form id="adminLoginForm">
+        <div class="field"><label for="adminEmailInput">Email</label><input id="adminEmailInput" name="email" type="email" autocomplete="username" required placeholder="email@example.com"></div>
+        <div class="field"><label for="adminPasswordInput">Password</label><input id="adminPasswordInput" name="password" type="password" autocomplete="current-password" required placeholder="Parolni kiriting"></div>
+        <button class="primary" type="submit">Admin sifatida kirish</button>
+      </form>
+      <div id="adminManagement" hidden>
+      <button class="admin-signout" id="adminSignOut" type="button">Tizimdan chiqish</button>
+      <form id="adminForm">
+        <div class="field"><label for="itemName">Kiyim nomi (qidiruvda chiqadi)</label><input id="itemName" name="name" required maxlength="120" placeholder="Masalan: Erkaklar ko'ylak va shim to'plami"></div>
+        <div class="field"><label for="itemCategory">Kategoriya</label><select id="itemCategory" name="category" required><option value="">Tanlang</option><option>Erkaklar</option><option>Ayollar</option><option>Poyabzal</option><option>Aksessuarlar</option></select></div>
+        <div class="field"><label for="itemPrice">Narxi (so‘m)</label><input id="itemPrice" name="price" type="number" min="1" step="1" required placeholder="250000"></div>
+        <div class="field"><label for="itemOldPrice">Eski narxi (ixtiyoriy)</label><input id="itemOldPrice" name="oldPrice" type="number" min="1" step="1" placeholder="300000"></div>
+        <div class="field"><label for="itemSizes">Mavjud razmerlar</label><input id="itemSizes" name="sizes" maxlength="100" placeholder="S, M, L, XL — standart uchun bo‘sh qoldiring"></div>
+        <div class="field"><label for="itemDescription">Mahsulot haqida</label><textarea id="itemDescription" name="description" rows="3" maxlength="1000" placeholder="Masalan: Xitoydan kelgan yangi kolleksiya, 100% paxta"></textarea></div>
+        <div class="field">
+          <label>Mahsulot rasmlari (4 tagacha)</label>
+          <div class="image-slot-grid">
+            <div class="image-slot">
+              <label for="imageSlot1">1-rasm (Asosiy)</label>
+              <input id="imageSlot1" name="imageSlot1" type="file" accept="image/*">
+              <div class="image-preview"><img alt="" hidden><span>Rasm tanlanmagan</span><button type="button" class="image-clear" data-clear-image="imageSlot1" aria-label="1-rasmni tozalash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            </div>
+            <div class="image-slot">
+              <label for="imageSlot2">2-rasm</label>
+              <input id="imageSlot2" name="imageSlot2" type="file" accept="image/*">
+              <div class="image-preview"><img alt="" hidden><span>Rasm tanlanmagan</span><button type="button" class="image-clear" data-clear-image="imageSlot2" aria-label="2-rasmni tozalash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            </div>
+            <div class="image-slot">
+              <label for="imageSlot3">3-rasm</label>
+              <input id="imageSlot3" name="imageSlot3" type="file" accept="image/*">
+              <div class="image-preview"><img alt="" hidden><span>Rasm tanlanmagan</span><button type="button" class="image-clear" data-clear-image="imageSlot3" aria-label="3-rasmni tozalash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            </div>
+            <div class="image-slot">
+              <label for="imageSlot4">4-rasm</label>
+              <input id="imageSlot4" name="imageSlot4" type="file" accept="image/*">
+              <div class="image-preview"><img alt="" hidden><span>Rasm tanlanmagan</span><button type="button" class="image-clear" data-clear-image="imageSlot4" aria-label="4-rasmni tozalash"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+            </div>
+          </div>
+          <span class="file-hint">Rasmlar Supabase Storage’ning products bucket’iga yuklanadi. Har biri 5 MB gacha.</span>
+        </div>
+        <button class="primary" type="submit">Mahsulot qo‘shish</button>
+        <p class="notice" id="adminNotice" role="status"></p>
+      </form>
+      <div class="admin-list" id="adminList"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-relevant="additions"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
