@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="720" viewBox="0 0 600 720">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eef6ff"/><stop offset="1" stop-color="#d9eaff"/></linearGradient></defs>
+  <rect width="600" height="720" fill="url(#g)"/>
+  <circle cx="300" cy="290" r="142" fill="#fff" opacity=".82"/>
+  <path d="M180 338c82-48 166-66 246-48l-58-76 38-43c18-20 48-10 45 17l-9 58c48 9 79 27 105 50-42 10-78 24-108 45l-36 38-48-16-52 19-40-26-45 19-38-37Z" fill="#176ce1" opacity=".92"/>
+  <path d="M213 369c54 34 113 50 177 48" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".85"/>
+  <text x="300" y="510" fill="#31547a" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="middle">SHARKLOOM</text>
+  <text x="300" y="554" fill="#7890a8" font-family="Arial,sans-serif" font-size="24" text-anchor="middle">Rasm yuklanmagan</text>
+</svg>

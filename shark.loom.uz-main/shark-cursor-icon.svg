@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+  <title id="title">Oceanic blue shark cursor</title>
+  <desc id="description">A streamlined blue shark angled down-right, with its pointed snout at the top-left pointer tip.</desc>
+  <defs>
+    <linearGradient id="sharkBody" x1="0.13" y1="0.08" x2="0.87" y2="0.92">
+      <stop offset="0" stop-color="#102c4a"/>
+      <stop offset="0.38" stop-color="#155b91"/>
+      <stop offset="0.72" stop-color="#287fb2"/>
+      <stop offset="1" stop-color="#0b2947"/>
+    </linearGradient>
+    <linearGradient id="finShade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b6597"/>
+      <stop offset="1" stop-color="#071f39"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0.08" y1="0.1" x2="0.8" y2="0.95">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d8e6ef"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#b9d9ea" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-48" y="-48" width="352" height="352" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5.5" result="wideBlur"/>
+      <feFlood flood-color="#19c9ff" flood-opacity=".82" result="wideCyan"/>
+      <feComposite in="wideCyan" in2="wideBlur" operator="in" result="wideGlow"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="tightBlur"/>
+      <feFlood flood-color="#00baff" flood-opacity=".95" result="tightCyan"/>
+      <feComposite in="tightCyan" in2="tightBlur" operator="in" result="tightGlow"/>
+      <feMerge>
+        <feMergeNode in="wideGlow"/>
+        <feMergeNode in="tightGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="256" height="256" fill="#ffffff"/>
+
+  <g filter="url(#cyanGlow)">
+  <g stroke="#f8fcff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M198 197c17-1 29-12 46-25l-9 33 19 44-34-21c-12-8-20-17-27-27Z" fill="url(#finShade)"/>
+    <path d="M211 204c9 8 20 15 34 20" fill="none" stroke="#b9d7e8" stroke-width="1.5"/>
+
+    <path d="M119 91c9-24 25-43 47-57-2 23-8 43-19 63-9-3-18-5-28-6Z" fill="url(#finShade)"/>
+    <path d="M105 77c-12-26-27-50-48-73 31 12 60 33 82 62-12 2-23 6-34 11Z" fill="url(#finShade)"/>
+
+    <path d="M1 1c35 12 68 35 101 67 38 37 78 84 113 143-24-5-49-18-76-39-38-29-74-64-103-99C15 41 3 12 1 1Z" fill="url(#sharkBody)"/>
+
+    <path d="M120 111c15-19 32-37 52-52-1 22-7 44-19 66-11-6-22-11-33-14Z" fill="url(#finShade)"/>
+    <path d="M116 117c-19 17-39 33-61 47 17 2 41-5 72-22-2-10-6-18-11-25Z" fill="url(#finShade)"/>
+
+    <path d="M6 9c11 20 28 44 51 70 30 34 65 67 101 94 15 11 29 20 43 26-18-3-38-14-61-31-37-28-73-62-103-97C18 40 8 17 6 9Z" fill="url(#belly)"/>
+  </g>
+
+  <path d="M16 20c16 26 38 53 65 81 27 28 56 54 86 76" fill="none" stroke="url(#highlight)" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#082744" stroke-linecap="round">
+    <path d="m67 66 12 18" stroke-width="3.1"/>
+    <path d="m76 61 13 19" stroke-width="3.1"/>
+    <path d="m85 57 13 19" stroke-width="3.1"/>
+    <path d="M7 11c7 9 15 18 24 26" stroke-width="1.8"/>
+  </g>
+
+  <path d="M29 27c4-5 11-6 17-2l-8 10Z" fill="#061a30"/>
+  <circle cx="39" cy="27" r="3.2" fill="#ffffff"/>
+  <circle cx="40" cy="26.2" r="1.15" fill="#143d61"/>
+
+  <path d="M1 1 9 7 3 11Z" fill="#ffffff" stroke="#082744" stroke-width="1.1" stroke-linejoin="round"/>
+  </g>
+</svg>
